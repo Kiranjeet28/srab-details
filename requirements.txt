@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+lxml
+validators
+tqdm
+python-dotenv
+pandas
+selenium
+webdriver-manager
+regex
